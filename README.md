@@ -2,7 +2,7 @@
 
 The website for [ADMS](https://github.com/karthik-the-legend/agentic-disaster-mgmt), a free app that brings published disaster alerts together and estimates whether your town may be covered.
 
-![The Response Centre in ADMS](img/response.webp)
+![The Disaster Map in ADMS](img/app-map.webp)
 
 **ADMS is not an official warning service.** Nothing on this website is live. For current warnings in India, use [SACHET](https://sachet.ndma.gov.in/). In an emergency in India, call 112.
 
@@ -23,7 +23,7 @@ Opening `index.html` directly will not work fully, because browsers block its sc
 | `index.html` | The page |
 | `css/`, `js/` | Styles and scripts |
 | `snapshot.json` | 165 public alerts recorded on 28 December 2026, used by the globe, the diagram and the map |
-| `img/` | A picture of the app from 28 December 2026, and the Earth from NASA Blue Marble |
+| `img/` | Pictures of the app from December 2026, and the Earth from NASA Blue Marble |
 
 Do not edit these files here. They are made from the app's repository, so that the website and the app agree:
 
